@@ -40,7 +40,9 @@ storage/processed/*
 !storage/processed/.gitkeep
 storage/results/*
 !storage/results/.gitkeep
+storage/reconstructed/*
 storage/cache/
+backend/storage/
 
 # IDEs & System files
 .DS_Store
