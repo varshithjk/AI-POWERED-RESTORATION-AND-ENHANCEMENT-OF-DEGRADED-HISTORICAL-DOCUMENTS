@@ -1,0 +1,17 @@
+# Pyrefly configuration for the backend package.
+python_interpreter = "/Users/varshithjk/Desktop/final pro/backend/.venv/bin/python"
+
+search_path = [
+  "/Users/varshithjk/Desktop/final pro/backend",
+  "/Users/varshithjk/Desktop/final pro",
+]
+
+source_paths = [
+  "/Users/varshithjk/Desktop/final pro/backend",
+]
+
+exclude = [
+  "/Users/varshithjk/Desktop/final pro/backend/.venv",
+  "**/__pycache__",
+  "**/*.pyc",
+]

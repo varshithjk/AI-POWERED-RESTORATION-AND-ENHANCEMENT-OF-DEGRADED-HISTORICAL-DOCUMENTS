@@ -1,0 +1,15 @@
+{
+  "python.defaultInterpreterPath": "/Users/varshithjk/Desktop/final pro/backend/.venv/bin/python",
+  "python.analysis.extraPaths": [
+    "/Users/varshithjk/Desktop/final pro/backend"
+  ],
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.autoImportCompletions": true,
+  "pyrefly.pythonInterpreter": "/Users/varshithjk/Desktop/final pro/backend/.venv/bin/python",
+  "pyrefly.projectRoots": [
+    "/Users/varshithjk/Desktop/final pro/backend"
+  ],
+  "css.lint.unknownAtRules": "ignore",
+  "scss.lint.unknownAtRules": "ignore",
+  "less.lint.unknownAtRules": "ignore"
+}

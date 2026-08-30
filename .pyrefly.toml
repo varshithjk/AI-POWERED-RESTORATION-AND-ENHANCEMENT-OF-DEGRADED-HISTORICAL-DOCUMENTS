@@ -1,0 +1,25 @@
+# Pyrefly configuration
+# Docs: https://github.com/facebook/pyrefly
+
+python_interpreter = "/Users/varshithjk/Desktop/final pro/backend/.venv/bin/python"
+
+# Search paths for module resolution (app.* and backend.*)
+search_path = [
+  "/Users/varshithjk/Desktop/final pro/backend",
+  "/Users/varshithjk/Desktop/final pro",
+]
+
+# Source directories to type-check
+source_paths = [
+  "/Users/varshithjk/Desktop/final pro/backend",
+  "/Users/varshithjk/Desktop/final pro/scripts",
+]
+
+# Exclude venv, frontend, ML weights, caches
+exclude = [
+  "/Users/varshithjk/Desktop/final pro/backend/.venv",
+  "/Users/varshithjk/Desktop/final pro/frontend",
+  "/Users/varshithjk/Desktop/final pro/ml",
+  "**/__pycache__",
+  "**/*.pyc",
+]

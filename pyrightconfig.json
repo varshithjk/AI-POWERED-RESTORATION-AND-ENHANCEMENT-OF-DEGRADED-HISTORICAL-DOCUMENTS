@@ -1,0 +1,23 @@
+{
+  "pythonVersion": "3.13",
+  "pythonPlatform": "Darwin",
+  "venvPath": "/Users/varshithjk/Desktop/final pro/backend",
+  "venv": ".venv",
+  "include": [
+    "/Users/varshithjk/Desktop/final pro/backend"
+  ],
+  "exclude": [
+    "/Users/varshithjk/Desktop/final pro/backend/.venv",
+    "/Users/varshithjk/Desktop/final pro/frontend",
+    "/Users/varshithjk/Desktop/final pro/ml",
+    "**/node_modules",
+    "**/__pycache__"
+  ],
+  "extraPaths": [
+    "/Users/varshithjk/Desktop/final pro/backend"
+  ],
+  "typeCheckingMode": "basic",
+  "reportMissingImports": "warning",
+  "reportMissingModuleSource": "none",
+  "useLibraryCodeForTypes": true
+}

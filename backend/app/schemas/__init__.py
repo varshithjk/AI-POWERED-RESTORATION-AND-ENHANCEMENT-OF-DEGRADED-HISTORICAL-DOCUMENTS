@@ -1,0 +1,23 @@
+"""Schemas module init."""
+from app.schemas.api import (
+    RegisterRequest,
+    LoginRequest,
+    TokenResponse,
+    UserResponse,
+    DocumentResponse,
+    DocumentListResponse,
+    PreprocessingConfig,
+    RestorationRequest,
+    JobStatusResponse,
+    ResultResponse,
+    MetricsResponse,
+    DegradationAnalysisResponse,
+    ModelRegistryResponse,
+    ModelUpdateRequest,
+    ExperimentCreateRequest,
+    ExperimentResponse,
+    ExperimentMetricResponse,
+    AdminStatisticsResponse,
+    MessageResponse,
+    ErrorResponse,
+)
